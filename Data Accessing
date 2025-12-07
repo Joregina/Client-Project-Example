@@ -1,0 +1,51 @@
+# Datasource
+Dataverse: PowerApps > Tables
+Table A
+Table B
+Relationship Type
+Key Field
+cog_branch
+cog_applicant
+1 → Many
+Table A: Branch/cog_branchid
+Table B: cog_branch
+cog_branch
+Contact
+1 → Many
+Table A: Branch/cog_branchid
+Table: cog_branch
+cog_branch
+cog_intakegroup
+1 → Many
+Branch
+Contact
+cog_eventattendance
+1 → Many
+Table A: Contact
+Table B: cog_contact
+Contact
+cog_event
+1 → Many
+Table A: Contact
+Table B: cog_facilitator
+Contact
+cog_classattendance
+1 → Many
+Table A: Contact
+Table B: cog_contact
+Contact
+cog_contactgreenlight
+1 → Many
+Table A: Contact
+Table B: cog_contact
+Contact
+cog_contactstatushistory
+1 → Many
+Table A: Contact
+Table B: cog_contacts
+Businessunit
+cog_classattendance
+1 → Many
+Table A: Business Unit
+Table B: owningbusinessunit
+
